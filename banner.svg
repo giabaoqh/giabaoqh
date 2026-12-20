@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 260" width="1080" height="260" role="img" aria-labelledby="title">
+<title id="title">Nguyễn Gia Bảo — Software Engineering Student</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".35">
+    <stop stop-color="#101733"/><stop offset=".5" stop-color="#253062"/><stop offset=".82" stop-color="#886099"/><stop offset="1" stop-color="#fc9d83"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#fff6c5"/><stop offset="1" stop-color="#ff996e"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1080" height="260" rx="22"/></clipPath>
+  <path id="star" d="M0 -7Q0 0 6 0Q0 0 0 7Q0 0 -6 0Q0 0 0 -7" fill="#ffe6c3"/>
+  <path id="pine" d="M0 0L-7 20H-4L-11 33H-6L-15 50H15L6 33H11L4 20H7Z"/>
+</defs>
+<g clip-path="url(#frame)" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="1080" height="260" fill="url(#sky)"/>
+<circle cx="895" cy="129" r="113" fill="#ffbf91" opacity=".12"/>
+<circle cx="895" cy="129" r="91" fill="#ffbf91" opacity=".21"/>
+<circle cx="895" cy="129" r="73" fill="url(#sun)"/>
+<use xlink:href="#star" x="555" y="47"/><use xlink:href="#star" x="705" y="87"/><use xlink:href="#star" x="1023" y="45"/>
+<path stroke="#fff" stroke-linecap="round" stroke-width="3" opacity=".7" d="M405 35h0M650 43h0M760 66h0M595 121h0M804 29h0M513 183h0M636 99h0"/>
+<path fill="#ffdec3" opacity=".65" d="M752 113h164l-101 -5zM914 91h177l-94 -6zM966 101h81l-58 3z"/>
+<path fill="#685287" d="M500 260L659 173L708 185L769 149L813 164L897 128L946 150L1022 119L1080 139V260Z"/>
+<path fill="#3b3974" d="M417 260Q620 228 755 115L792 110Q885 182 975 197L1080 163V260Z"/>
+<path fill="#ffe1d5" d="M688 164Q726 140 755 115L792 110L851 152L799 133L812 150L772 130L742 156L751 137Z"/>
+<path fill="#222951" d="M302 260L497 217L565 229L698 181L781 207L850 191L901 202L1080 129V260Z"/>
+<g fill="#10172f">
+<path d="M0 222Q160 211 366 241T755 228L851 239L1080 178V260H0Z"/>
+<use xlink:href="#pine" transform="translate(982 161) scale(1.2)"/><use xlink:href="#pine" x="951" y="177"/><use xlink:href="#pine" transform="translate(1021 127) scale(1.65)"/><use xlink:href="#pine" transform="translate(1063 99) scale(2)"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="58" y="68" fill="#ffc9ae" font-size="21" font-weight="bold" letter-spacing="4">@GIABAOQH</text>
+<text x="54" y="142" fill="#fffaf5" font-size="62" font-weight="bold" letter-spacing="-2">Nguyễn Gia Bảo</text>
+<text x="58" y="187" fill="#dae3ff" font-size="27">Software Engineering Student</text>
+</g>
+</g></svg>
