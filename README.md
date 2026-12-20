@@ -14,16 +14,7 @@
   I build browser extensions for studying Japanese and staying focused.
 </p>
 
-<h3 align="center">🎮 Player profile</h3>
-
-```ts
-const bao = {
-  mainQuest: "Study software engineering",
-  sideQuest: "Read Japanese with fewer lookups",
-  buildStyle: "Local-first, with offline support",
-  skillTree: ["Browser extensions", "Android", "Computer vision"]
-}
-```
+<img src="./desk.png" width="100%" alt="Pixel art of a coding desk and a sleeping orange cat overlooking a moonlit city">
 
 <p align="center">
   🌸 <strong>一歩ずつ</strong> · <em>ippo zutsu</em> · One step at a time
