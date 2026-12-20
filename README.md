@@ -26,4 +26,11 @@
   <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,kotlin,flutter,java,python,postgres,firebase&amp;perline=10" width="500" alt="TypeScript, JavaScript, React, Node.js, Kotlin, Flutter, Java, Python, PostgreSQL, Firebase">
 </p>
 
+<h3 align="center">GitHub Achievements</h3>
+
+<p align="center">
+  <a href="https://github.com/giabaoqh?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" alt="YOLO" title="YOLO"></a>
+  <a href="https://github.com/giabaoqh?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" alt="Pull Shark" title="Pull Shark"></a>
+</p>
+
 <p align="center"><a href="https://github.com/giabaoqh?tab=repositories">Explore all my repositories →</a></p>
