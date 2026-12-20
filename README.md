@@ -11,17 +11,23 @@
 <h2 align="center">こんにちは 👋 I’m Bảo</h2>
 
 <p align="center">
-  I build browser extensions that help me study Japanese and stay focused.<br>
-  With Nihongo Helper, I can turn a word on a page into a flashcard.
+  I build browser extensions for studying Japanese and staying focused.
 </p>
 
-### 🕹️ Featured projects
+<h3 align="center">🎮 Player profile</h3>
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| 🌸 **[Nihongo Helper](https://github.com/giabaoqh/nihongo-helper-ext)** | Add furigana to Japanese text, look up words, and review flashcards offline. | `JavaScript` |
-| 🌙 **[NookSpace](https://github.com/giabaoqh/nookspace-extension)** | Open a new tab to take notes, plan tasks, or start a shared Pomodoro timer. | `TypeScript` |
-| 🌱 **[AI Waste Classification](https://github.com/giabaoqh/ai-waste-classification)** | Snap a photo of an item to get recycling and disposal tips. | `Python` |
+```ts
+const bao = {
+  mainQuest: "Study software engineering",
+  sideQuest: "Read Japanese with fewer lookups",
+  buildStyle: "Local-first, with offline support",
+  skillTree: ["Browser extensions", "Android", "Computer vision"]
+}
+```
+
+<p align="center">
+  🌸 <strong>一歩ずつ</strong> · <em>ippo zutsu</em> · One step at a time
+</p>
 
 <h3 align="center">My toolkit</h3>
 
