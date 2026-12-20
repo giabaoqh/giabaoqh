@@ -1,24 +1,32 @@
-<img src="./banner.svg" width="100%" alt="Nguyễn Gia Bảo · Software Engineering Student">
+<img src="./banner.svg" width="100%" alt="Nguyễn Gia Bảo · Software Engineering Student in Vietnam · Learning Japanese">
 
-Hi, I’m **Bảo** 👋 I study software engineering in Vietnam and I’m learning Japanese. I build browser extensions for studying, from looking up a Japanese word mid-sentence to running a focus session with friends.
+<p align="center">
+  <a href="https://www.facebook.com/boluvtly.2504"><img alt="Facebook" height="25" src="https://img.shields.io/badge/Facebook-414A86?style=flat-square&amp;logo=facebook&amp;logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.youtube.com/@NinoYGO"><img alt="YouTube" height="25" src="https://img.shields.io/badge/YouTube-9E4260?style=flat-square&amp;logo=youtube&amp;logoColor=white"></a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/ninoygo"><img alt="Buy me a coffee" height="25" src="https://img.shields.io/badge/Buy_me_a_coffee-FFCA99?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=211A3B"></a>
+</p>
 
-## Selected projects
+<h2 align="center">こんにちは 👋 I’m Bảo</h2>
 
-**[Nihongo Helper](https://github.com/giabaoqh/nihongo-helper-ext)** · `JavaScript`  
-Read Japanese with furigana, look up words in context, and practice with spaced repetition flashcards offline.
+<p align="center">
+  I build browser extensions that help me study Japanese and stay focused.<br>
+  With Nihongo Helper, I can turn a word on a page into a flashcard.
+</p>
 
-**[NookSpace](https://github.com/giabaoqh/nookspace-extension)** · `TypeScript`  
-Turn a new browser tab into a study space with local notes, a task list, and a shared Pomodoro timer for group sessions.
+### 🕹️ Featured projects
 
-**[AI Waste Classification](https://github.com/giabaoqh/ai-waste-classification)** · `Python`  
-Take a photo of a household item to identify the type of waste and get recycling or disposal tips.
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| 🌸 **[Nihongo Helper](https://github.com/giabaoqh/nihongo-helper-ext)** | Add furigana to Japanese text, look up words, and review flashcards offline. | `JavaScript` |
+| 🌙 **[NookSpace](https://github.com/giabaoqh/nookspace-extension)** | Open a new tab to take notes, plan tasks, or start a shared Pomodoro timer. | `TypeScript` |
+| 🌱 **[AI Waste Classification](https://github.com/giabaoqh/ai-waste-classification)** | Snap a photo of an item to get recycling and disposal tips. | `Python` |
 
-## Tools I use
+<h3 align="center">My toolkit</h3>
 
-**Web** · TypeScript, JavaScript, React, Node.js  
-**Mobile** · Kotlin, Java, Flutter  
-**Data** · Python, PostgreSQL, SQLite, Firebase
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,kotlin,flutter,java,python,postgres,firebase&amp;perline=10" width="500" alt="TypeScript, JavaScript, React, Node.js, Kotlin, Flutter, Java, Python, PostgreSQL, Firebase">
+</p>
 
----
-
-[Facebook](https://www.facebook.com/boluvtly.2504)　·　[YouTube](https://www.youtube.com/@NinoYGO)　·　[Buy me a coffee](https://buymeacoffee.com/ninoygo)
+<p align="center"><a href="https://github.com/giabaoqh?tab=repositories">Explore all my repositories →</a></p>
